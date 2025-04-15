@@ -6,6 +6,8 @@ from tensorflow.keras.models import load_model
 from tensorflow.keras.preprocessing.sequence import pad_sequences
 import re
 
+import utils.transport
+import utils.session
 # Load tokenizers
 with open('models/eng_tokenizer.pickle', 'rb') as handle:
     eng_tokenizer = pickle.load(handle)
